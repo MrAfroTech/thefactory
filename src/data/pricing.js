@@ -17,7 +17,7 @@ export const EXPERIENCES = [
     name: 'After Midnight Entry',
     tagline: 'Pull up late',
     pricing: 'per-person',
-    price: 20,
+    price: 50,
     included: 1,
     max: 10,
     description: 'Skip the door price. Prepaid admission for arrivals after midnight.',
@@ -28,7 +28,7 @@ export const EXPERIENCES = [
     name: 'VIP Booth',
     tagline: 'Up to 6 guests',
     pricing: 'table',
-    price: 150,
+    price: 375,
     included: 6,
     max: 8,
     description: 'A reserved booth for you and your crew, set up with ice and mixers on arrival.',
@@ -39,7 +39,7 @@ export const EXPERIENCES = [
     name: 'VIP Section',
     tagline: 'Up to 10 guests',
     pricing: 'table',
-    price: 300,
+    price: 750,
     included: 10,
     max: 14,
     popular: true,
@@ -51,7 +51,7 @@ export const EXPERIENCES = [
     name: 'Premier Section',
     tagline: 'Up to 15 guests',
     pricing: 'table',
-    price: 500,
+    price: 1250,
     included: 15,
     max: 20,
     description: 'The best section in the house, next to the DJ, with a sparkler presentation.',
@@ -62,7 +62,7 @@ export const EXPERIENCES = [
     name: 'Birthday Package',
     tagline: 'Celebrate in style',
     pricing: 'table',
-    price: 250,
+    price: 625,
     included: 8,
     max: 12,
     description: 'A VIP section for the birthday crew, with a DJ shout-out, sign and sparklers.',
@@ -70,15 +70,15 @@ export const EXPERIENCES = [
   },
 ];
 
-export const EXTRA_GUEST_RATE = 25;
+export const EXTRA_GUEST_RATE = 62.5;
 
 export const ADD_ONS = [
-  { id: 'refill', name: 'Ice & Mixer Refill', price: 40, note: 'A second round of ice, juice & soda' },
-  { id: 'sparklers', name: 'Sparkler Presentation', price: 35, note: 'Lights-down sparkler walk-out' },
-  { id: 'hookah', name: 'Hookah', price: 60, note: 'Premium flavor, delivered to your table' },
-  { id: 'banner', name: 'Custom Banner', price: 30, note: 'Name & occasion, hung at your section' },
-  { id: 'photo', name: 'Photo & Video Package', price: 75, note: 'Photographer stop + edited clips' },
-  { id: 'parking', name: 'Reserved Parking', price: 25, note: '2 spots near the entrance' },
+  { id: 'refill', name: 'Ice & Mixer Refill', price: 100, note: 'A second round of ice, juice & soda' },
+  { id: 'sparklers', name: 'Sparkler Presentation', price: 87.5, note: 'Lights-down sparkler walk-out' },
+  { id: 'hookah', name: 'Hookah', price: 150, note: 'Premium flavor, delivered to your table' },
+  { id: 'banner', name: 'Custom Banner', price: 75, note: 'Name & occasion, hung at your section' },
+  { id: 'photo', name: 'Photo & Video Package', price: 187.5, note: 'Photographer stop + edited clips' },
+  { id: 'parking', name: 'Reserved Parking', price: 62.5, note: '2 spots near the entrance' },
 ];
 
 export const GRATUITY_OPTIONS = [0, 15, 18, 20];
